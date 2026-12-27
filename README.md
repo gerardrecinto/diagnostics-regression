@@ -5,7 +5,7 @@ Devices send battery and performance numbers. This lab ingests them with Spark, 
 [![CI](https://github.com/gerardrecinto/diagnostics-regression-lab/actions/workflows/ci.yml/badge.svg)](https://github.com/gerardrecinto/diagnostics-regression-lab/actions/workflows/ci.yml)
 [![License: MIT](https://img.shields.io/github/license/gerardrecinto/diagnostics-regression-lab)](LICENSE)
 
-**[Live page: move the thresholds and watch the bugs appear](https://gerardrecinto.github.io/diagnostics-regression-lab/)**
+**[Live page: move the thresholds and watch the bugs appear](https://gerardrecinto.github.io/diagnostics-regression/)**
 
 ## Run it
 
